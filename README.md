@@ -16,3 +16,5 @@ Aplicação web focada em saúde, bem-estar e inclusão física para jovens, adu
 * **CSS3:** Estilização, layout flexível e design responsivo.
 
 ---
+
+🌐 Acesse o site: https://adielsantiago.github.io/projeto-academia/
