@@ -237,7 +237,11 @@ footer a:hover {
 /* =========================================
    RESPONSIVIDADE (Celulares e telas pequenas)
    ========================================= */
-@media (max-width: 700px) {
+@media (max-width: 720px) {
+    main{
+        width: 93vw;
+    }
+    
     h1 {
         font-size: 32px;
     }
@@ -247,11 +251,24 @@ footer a:hover {
     }
 
     article {
-        flex-direction: column;
+        display: block;
     }
 
-    article img {
+    img {
         width: 100%;
         height: 220px;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    footer{
+        font-size: 11px;
+    }
+}
+
+@media(max-width: 590px){
+    nav > a{
+        font-size: 13px;
+        padding: 8px;
     }
 }
