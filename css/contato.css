@@ -348,7 +348,7 @@ footer a:hover {
 
 @media(max-width: 720px) {
     footer{
-        font-size: 11px;
+        font-size: 9px;
     }
 }
 
@@ -365,7 +365,7 @@ footer a:hover {
 
 @media(max-width: 590px){
     nav > a{
-        font-size: 13px;
+        font-size: 11px;
         padding: 8px;
     }
 }
