@@ -85,6 +85,7 @@ header > h1 {
 
 nav {
     padding: 8px;
+    display: flex;
 }
 
 nav > a {
@@ -221,4 +222,27 @@ footer a:hover{
     text-underline-offset: 7px;
     color: var(--amarelo_claro);
     transition-duration: 230ms;
+}
+
+@media(max-width: 720px) {
+    
+    main{
+        width: 93vw;
+    }
+
+
+    footer{
+        font-size: 11px;
+    }
+
+    div.chamada_planos > p{
+        font-size: 15px;
+    }
+}
+
+@media(max-width: 590px){
+    nav > a{
+        font-size: 13px;
+        padding: 8px;
+    }
 }
