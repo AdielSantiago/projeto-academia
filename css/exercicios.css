@@ -29,10 +29,7 @@
     box-sizing: border-box;
 }
 
-html, body {
-    height: 100vh;
-    width: 100vw;
-}
+
 
 body {
     margin: 0;
@@ -74,6 +71,7 @@ header > h1 {
 
 nav {
     padding: 8px;
+    display: flex;
 }
 
 nav > a {
@@ -94,8 +92,8 @@ nav > a:hover {
 }
 
 section.header nav {
-    display: block;
-    width: fit-content;
+    flex-flow: row wrap;
+    justify-content: center;
     margin: auto;
     margin-top: 20px;
     margin-bottom: 20px;
@@ -247,7 +245,11 @@ footer a:hover {
 /* =========================================
    RESPONSIVIDADE (CELULARES E TELAS PEQUENAS)
    ========================================= */
-@media (max-width: 700px) {
+@media (max-width: 720px) {
+    main{
+        width: 93vw;
+    }
+    
     h1 {
         font-size: 32px;
     }
@@ -265,5 +267,16 @@ footer a:hover {
         height: 220px;
         margin-right: 0;
         margin-bottom: 15px;
+    }
+
+    footer{
+        font-size: 11px;
+    }
+}
+
+@media(max-width: 590px){
+    nav > a{
+        font-size: 13px;
+        padding: 8px;
     }
 }
