@@ -107,6 +107,7 @@ header > h1 {
 
 nav {
     padding: 8px;
+    display: flex;
 }
 
 nav > a {
@@ -196,7 +197,13 @@ section > p {
 } 
 
 section#cards {
+    width: 95vw;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+
+   
 }
 
 
@@ -204,18 +211,16 @@ section#cards {
    CARTÕES DE DESTAQUE
    ========================================= */
 div.cartões_de_destaque {
-    display: inline-block;
     vertical-align: top;
-    width: 42%;
-    min-height: 250px;
     box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.26);
     margin-bottom: 20px;
     margin-right: 2%;
     padding: 0;
     background-color: var(--cinza_escurecido);
     border-radius: 10px;
-    overflow: hidden;
     color: var(--branco);
+    flex-basis: 600px;
+    flex-shrink: 1;
     transition-duration: 180ms;
 }
 
@@ -297,7 +302,7 @@ footer {
     border-top: 4px solid var(--amarelo_forte);
     text-align: center;
     color: var(--branco);
-    font-size: 14px;
+    font-size: 15px;
 }
 
 footer p {
@@ -318,4 +323,28 @@ footer a:hover {
     text-underline-offset: 7px;
     color: var(--amarelo_claro);
     transition-duration: 230ms;
+}
+
+@media(max-width: 720px) {
+    
+    section#cards{
+        display: block;
+        margin: 20px auto;
+        width: 90vw;
+    }
+
+    div.cartões_de_destaque{
+        box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.388);
+    }
+
+    footer{
+        font-size: 11px;
+    }
+}
+
+@media(max-width: 590px){
+    nav > a{
+        font-size: 13px;
+        padding: 8px;
+    }
 }
