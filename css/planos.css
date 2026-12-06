@@ -61,10 +61,12 @@ header > h1 {
     color: var(--branco);
     margin-bottom: 1vw;
     text-align: center;
+    font-family: var(--fonte_titulos);
 }
 
 nav {
     padding: 8px;
+    display: flex;
 }
 
 nav > a {
@@ -341,4 +343,17 @@ footer a:hover {
   .card .preco-atual {
     font-size: 2.8rem;
   }
+}
+
+@media(max-width: 720px) {
+    footer{
+        font-size: 11px;
+    }
+}
+
+@media(max-width: 590px){
+    nav > a{
+        font-size: 13px;
+        padding: 8px;
+    }
 }
